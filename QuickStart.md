@@ -35,23 +35,32 @@ git submodule update --init --recursive
 
 ## Create Map
 Open Tiled. Create new map. Leave settings at default; they can be changed later. Save as `mymap.tmx` in the project directory.
+
 In Map properties, add a new custom property. Name it "gravity" and give it "float" type. Set the value to 300.
+
 |Name|Type|Value|
 |-|-|
 |gravity|float|300.0|
+
 In Layers, create a new Object Layer for the static environment: ground, walls, etc.
+
 Select the Object Layer to unlock the Object tools and view the layer properties. Give this layer two custom properties for collision.
+
 |Name|Type|Value|
 |-|-|
 |collidable|bool|☑ (true)|
 |static|bool|☑ (true)|
+
 Add shapes into this layer to create an environment. 
 
 In Layers, create another Object Layer for moving objects. Select this layer and add one or more shapes.
+
 Select all the shapes and give them the collidable custom property.
+
 |Name|Type|Value|
 |-|-|
 |collidable|bool|☑ (true)|
+
 Save the map. Then export it into the project directory as "mymap.lua"; make sure to set the file type to "Lua files (*.lua)".
 
 ## Run Project
