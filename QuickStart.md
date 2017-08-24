@@ -9,7 +9,6 @@ Download and install:
 - Tiled editor, latest version https://thorbjorn.itch.io/tiled
 - Text editor for Lua code, such as https://studio.zerobrane.com/
 - git version control, latest version https://git-scm.com/
-- git large file storage extension, latest version https://git-lfs.github.com/
 
 ## Create Project
 
@@ -75,3 +74,14 @@ Finally go back to the Terminal or Command Prompt and run LÖVE on the project d
 love .
 ```
 The game should run and you should see the objects tumbling and rolling about the environment.
+
+## Commit Changes
+Add the files you worked on (added or changed) to git's commit stage.
+```bash
+git add .
+```
+Commit the files. For the commit message, write a summary of the work being committed.
+```bash
+git commit -m "Created mygame project with first map."
+```
+(If git asks for your identity, follow its instructions. Then try to commit again.)
